@@ -1,0 +1,35 @@
+/* BlueLeaf Bank - responsive rules.
+   Mobile-first: styles.css is the phone layout; these queries add columns and spacing as the screen grows
+   (tablet from 601px, desktop from 901px). */
+
+/* ---------- Tablet and up ---------- */
+@media (min-width: 601px) {
+  body { font-size: 1.0625rem; }
+  .grid-2, .grid-3, .grid-4 { grid-template-columns: repeat(2, 1fr); }
+  .thumbs { grid-template-columns: repeat(2, 1fr); }
+  .footer-grid { grid-template-columns: 1fr 1fr; }
+  .hero-actions .btn { width: auto; }
+  .panel { padding: 2rem; }
+  .brand { font-size: 1.35rem; }
+  .lb-prev, .lb-next { top: 50%; bottom: auto; transform: translateY(-50%); }
+  .lb-prev { left: 1rem; }
+  .lb-next { right: 1rem; }
+}
+
+/* ---------- Desktop ---------- */
+@media (min-width: 901px) {
+  section { padding: 4rem 0; }
+  .grid-3 { grid-template-columns: repeat(3, 1fr); }
+  .grid-4 { grid-template-columns: repeat(4, 1fr); }
+  .split { grid-template-columns: 1fr 1fr; gap: 3rem; }
+  .thumbs { grid-template-columns: repeat(3, 1fr); }
+  .footer-grid { grid-template-columns: 1.6fr 1fr 1fr 1.2fr; }
+  .hero { min-height: 560px; }
+  .hero .container { padding: 4.5rem 0; }
+
+  .nav-toggle { display: none; }
+  .main-nav { position: static; display: block; background: none; border: 0; }
+  .main-nav ul { flex-direction: row; align-items: center; padding: 0; }
+  .main-nav a { padding: .6rem .9rem; }
+  .main-nav .nav-cta { margin: 0 0 0 .4rem; }
+}
